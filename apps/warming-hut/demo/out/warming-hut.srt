@@ -1,0 +1,91 @@
+1
+00:00:03,204 --> 00:00:08,044
+After a winter storm, crews work outdoors for ten hours in biting wind.
+
+2
+00:00:09,069 --> 00:00:12,009
+Warming Hut puts every crew on a timber
+
+3
+00:00:12,009 --> 00:00:15,779
+wall of mercury thermometers beside the hut stove.
+
+4
+00:00:16,579 --> 00:00:19,506
+Each tube shows minutes left before the next
+
+5
+00:00:19,506 --> 00:00:22,899
+required warm-up break, calculated from wind chill.
+
+6
+00:00:23,699 --> 00:00:27,554
+Hanging job tags scale with duration; a warm-up knot
+
+7
+00:00:27,554 --> 00:00:30,446
+marks jobs that span a full work block.
+
+8
+00:00:31,257 --> 00:00:34,605
+Blocked aerial jobs sit on the held rail with
+
+9
+00:00:34,605 --> 00:00:37,804
+a dark band and the exact hour gusts clear.
+
+10
+00:00:38,604 --> 00:00:40,325
+Switch to the Slack lens to see
+
+11
+00:00:40,325 --> 00:00:43,044
+which jobs risk missing their latest-by deadline.
+
+12
+00:00:43,852 --> 00:00:46,714
+Switch back to Cold budget and click a crew in the
+
+13
+00:00:46,714 --> 00:00:49,862
+Today panel who is within fifteen minutes of a warm-up.
+
+14
+00:00:50,663 --> 00:00:53,773
+The thermometer mercury and the Today panel always agree.
+
+15
+00:00:54,573 --> 00:00:58,393
+Toggle to the Supervisor view to highlight co-signed overrides.
+
+16
+00:00:59,197 --> 00:01:01,597
+Open the Hut board to inspect blocked
+
+17
+00:01:01,597 --> 00:01:04,127
+aerial jobs and test the override rule.
+
+18
+00:01:04,928 --> 00:01:09,118
+An override without a thirty-character reason is refused on the spot.
+
+19
+00:01:09,924 --> 00:01:12,380
+With a full justification and a separate
+
+20
+00:01:12,380 --> 00:01:15,634
+duty supervisor co-signing, the override is recorded.
+
+21
+00:01:16,448 --> 00:01:19,088
+Open the Stove log to record a warm-up
+
+22
+00:01:19,088 --> 00:01:21,658
+break and reset a crew’s cold budget.
+
+23
+00:01:22,464 --> 00:01:27,924
+Warming Hut keeps dispatch fast and cold-stress limits impossible to forget.
